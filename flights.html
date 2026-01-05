@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flights - Booking.com</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="top-nav">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="Booking.com Logo">
+                </div>
+                <div class="top-right">
+                    <button class="btn-outline">Log in</button>
+                    <button class="btn-filled">Sign up</button>
+                </div>
+            </div>
+            <div class="bottom-nav">
+                <nav class="nav-tabs">
+                    <a href="stays.html" class="nav-tab"><i class="fas fa-bed"></i> Stays</a>
+                    <div class="nav-tab active"><i class="fas fa-plane"></i> Flights</div>
+                    <a href="flight-hotel.html" class="nav-tab"><i class="fas fa-plane"></i><i class="fas fa-bed"></i> Flight + Hotel</a>
+                    <a href="car-rental.html" class="nav-tab"><i class="fas fa-car"></i> Car rental</a>
+                    <a href="attractions.html" class="nav-tab"><i class="fas fa-camera"></i> Attractions</a>
+                    <a href="airport-taxis.html" class="nav-tab"><i class="fas fa-taxi"></i> Airport taxis</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Find your flight</h1>
+            <p>Search deals on flights worldwide...</p>
+            <div class="search-bar">
+                <div class="search-input">
+                    <i class="fas fa-plane"></i>
+                    <input type="text" placeholder="From where?">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-plane"></i>
+                    <input type="text" placeholder="To where?">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-calendar"></i>
+                    <input type="text" placeholder="Departure date">
+                </div>
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="benefits-container">
+            <h2>Why book flights with Booking.com?</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-plane"></i></div>
+                    <h3>Wide selection</h3>
+                    <p>Thousands of flights from top airlines</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <h3>Best prices</h3>
+                    <p>Guaranteed lowest fares</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Secure booking</h3>
+                    <p>Safe and easy payment</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 support</h3>
+                    <p>Help whenever you need</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
